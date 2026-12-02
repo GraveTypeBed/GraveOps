@@ -36,7 +36,7 @@ public sealed class RemoteLinuxDiscoveryService
         new("SABnzbd", [8080], ["sabnzbd", "sabnzbdplus"], ["sabnzbd"]),
         new("qBittorrent", [8080, 8081], ["qbittorrent", "qbittorrent-nox"], ["qbittorrent"]),
         new("Tdarr", [8265], ["tdarr_server", "tdarr server", "haveagitgat/tdarr"], ["tdarr"]),
-        new("Maintainerr", [6246], ["maintainerr", "ghcr.io/jorenn92/maintainerr"], ["maintainerr"]),
+        new("Maintainerr", [6246], ["maintainerr", "ghcr.io/jorenn92/maintainerr", "ghcr.io/maintainerr/maintainerr"], ["maintainerr"]),
         new("Pi-hole", [80, 443], ["pihole", "pihole-FTL"], ["pi-hole", "pihole"])
     ];
 
